@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- METADATOS ACTUALIZADOS -->
+    <meta name="description"
+          content="POKECLASE DRAGÓN: Explorador de Pokémon tipo dragón usando la PokéAPI. Proyecto de Vargas Paucar Angel Hear - IESTP Señor de la Divina Misericordia.">
+
+    <meta name="theme-color" content="#d6d8ff">
+    <title>POKECLASE | Categoría Dragón</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&family=Space+Grotesk:wght@400;500;700&display=swap"
+          rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+<div class="page">
+    <header class="hero">
+
+        <!-- BLOQUE DE LOGO + INFORMACIÓN PERSONAL -->
+        <div class="brand">
+
+            <img src="https://www.isdm.edu.pe/images/logo---copia_cizweupl.png"
+                 alt="Logo IESTP">
+
+            <div class="brand-text">
+                <h1 class="brand-name">IESTP Señor de la Divina Misericordia</h1>
+                <h2 class="brand-note">Explorador oficial de PokéAPI - Tipo Dragón</h2>
+
+                <!-- INFORMACIÓN PERSONAL -->
+                <div class="student-info">
+                    <p><strong>Nombre:</strong> Vargas Paucar Angel Hear</p>
+                    <p><strong>Ciclo:</strong> 6°</p>
+                    <p><strong>Carrera:</strong> Arquitectura de Plataformas y Servicios de TI</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- TÍTULOS -->
+        <div class="titles">
+            <h1>POKECLASE - Dragón</h1>
+            <p>Busca un Pokémon por <strong>nombre o ID</strong> y obtén la lista completa de Pokémon tipo dragón.</p>
+        </div>
+
+        <!-- FORMULARIO -->
+        <div class="actions">
+            <form id="search-form" class="search-form">
+                <label for="pokemon-input">Nombre o ID del Pokémon</label>
+                <div class="input-group">
+                    <input id="pokemon-input" name="pokemon" type="text"
+                           placeholder="Ejemplo: dragonite o 149" autocomplete="off" required>
+                    <button type="submit">Buscar</button>
+                </div>
+            </form>
+        </div>
+    </header>
+
+    <section class="status" id="status" aria-live="polite"></section>
+
+    <!-- RESULTADO INDIVIDUAL -->
+    <section class="single" aria-live="polite">
+        <h2>Resultado individual</h2>
+        <div id="pokemon-card" class="card single-card empty">
+            <p class="placeholder">Ingresa un nombre para ver la información del Pokémon.</p>
+        </div>
+    </section>
+
+    <!-- LISTA TIPO DRAGÓN -->
+    <section class="fire-section">
+        <div class="section-header">
+            <h2>Pokémon de tipo dragón</h2>
+            <p>Lista dinámica obtenida desde la PokéAPI.</p>
+            <button class="fire-btn" id="fire-btn" type="button">Traer todos los de dragón</button>
+        </div>
+
+        <div id="fire-grid" class="grid"></div>
+    </section>
+</div>
+
+<script src="script.js" defer></script>
+</body>
+</html>
